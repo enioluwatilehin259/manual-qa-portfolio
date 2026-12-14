@@ -3,6 +3,8 @@
 **Ayoola Oluwatimilehin · Innovate With Enioluwatilehin**  
 [Business website](https://innovatewithenioluwatilehin.com)
 
+[Read two anonymized project case studies](case-studies.md) for mobile release QA and public-records validation.
+
 This is an illustrative QA deliverable for a fictional product, not a client engagement or a record of tests run on a live site. It shows what a founder receives after commissioning a focused manual QA pass.
 
 ## Scope
